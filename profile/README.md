@@ -7,15 +7,18 @@
   </a>
 </p>
 
-<h3 align="center">PRs move. No reds that aren't yours. No queue.</h3>
+<p align="center"><sub>AGENTS WRITE CODE FASTER THAN CI CAN LAND IT</sub></p>
+
+<h3 align="center">Your agents write the PRs. ModernCI lands them.</h3>
 
 <p align="center">
-Queue, CI and your compute in one engine, plus build and release, billed per PR that lands.<br>
-Built for every push your team and your agents make.
+The layer between your forge and your machines: it runs, caches and lands, so your forge just stores code.<br>
+Software, not rented hardware. Faster machines or less work? Both.
 </p>
 
 <p align="center">
-  <a href="https://modernci.dev"><b>modernci.dev</b></a> ·
+  <a href="https://modernci.dev/early-access/"><b>Register interest</b></a> ·
+  <a href="https://modernci.dev">modernci.dev</a> ·
   <a href="https://modernci.dev/docs/">Docs</a> ·
   <a href="https://modernci.dev/pricing/">Pricing</a> ·
   <a href="https://modernci.dev/why/">Why ModernCI</a>
@@ -23,12 +26,20 @@ Built for every push your team and your agents make.
 
 ---
 
-- **Fastest path from push to landed.** A merge queue with batching and bisect that also runs the checks, so it can reuse exact results and pick the tests that matter.
-- **Your compute.** Any machine becomes a runner with `mci runner up`, and `mci run <command>` runs anything on demand.
-- **Built for agents.** Agents connect over MCP, get reds pushed to them, and their fixes are verified before anything lands.
-- **Build, sign, release.** Signing and provenance built in, publishing to every package channel.
-- **Every PR shows a receipt** of what it cost and what it saved.
+**One ModernCI, two ways to start** (switch any repo at any time):
 
-ModernCI is in early access. This GitHub organisation hosts distribution only (the Homebrew tap, the setup action and the GitHub App). Development happens elsewhere.
+- **[Keep your pipeline](https://modernci.dev/runner/).** Your forge's YAML stays as it is; ModernCI runs the jobs on your machines.
+- **[Let ModernCI run it](https://modernci.dev/ci/).** ModernCI decides what runs on each push, queues and lands your PRs, and hands failures to your agents.
+
+**Why it's fast**
+
+- **Runs less.** Work already proven on the same code is skipped, and skipped work is free.
+- **Packs your machines.** One engine places every job on Macs and Linux you own or in your own cloud.
+- **Lands PRs.** A merge queue with batching, bisection and flaky-test handling.
+- **Built for agents.** Agents connect over MCP, get failures pushed to them, and fix and push again.
+
+**Pricing:** per job that runs on a machine. Never per seat: add every person and agent you like.
+
+ModernCI launches **January 1, 2027**. This GitHub organisation hosts distribution (the Homebrew tap, the setup action and the GitHub App); development happens elsewhere.
 
 Contact: [hello@modernci.dev](mailto:hello@modernci.dev)
